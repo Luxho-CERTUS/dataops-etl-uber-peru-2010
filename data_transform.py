@@ -20,6 +20,9 @@ try:
         data['end_at'] - data['start_at']
     ).dt.total_seconds() / 60
 
+    # nueva columna ejemplo
+    data['trip_hours'] = data['trip_duration_minutes'] / 60
+
     # convertir precio de centavos a soles
     data['price_soles'] = data['price'] / 100
 
